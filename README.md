@@ -55,3 +55,9 @@ python3 -B awn/scripts/recommend.py examples/plan.json
 - [メンテナンスノート](MAINTENANCE.md) · [能力の一覧](awn/references/能力.tsv) · [名鑑](awn/名鑑.json)
 
 ②はローカルで動きます。①と③のデータの扱いは利用するLLM環境に依存します。機密情報を渡す前に利用環境の設定を確かめてください。
+
+## ライセンス
+
+推薦プログラム、スキルの入口、LLMへの指示には [MIT License](LICENSES/MIT.txt) を、辞書、採点データ、解説資料には [CC BY 4.0](LICENSES/CC-BY-4.0.txt) を適用しています。どちらも商用利用できます。
+
+AWNを使って書いた通常の文章に、AWNのクレジット表示は不要です。AWN自体や辞書を再配布する場合は、[ファイル別の適用範囲とクレジットの例](LICENSE.md)をご確認ください。
